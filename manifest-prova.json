@@ -1,7 +1,7 @@
 {
-  "versione": "0.1.0-prova",
+  "versione": "0.2.0-prova",
   "canale": "prova",
-  "file": "autovia-0.1.0-prova.zip",
-  "sha256": "12c6d5c58233af528d8b221e5446269713226d30335645e5d1e128c8329c21a2",
-  "firma": "vmsVztoPQ9Gj4AxzUPneNiE3B+LEpaw8DV8uzMBVnPRXKgFjrDHQL55DwsXJM1mKEOYFuF3tCEBRHYKu8BxgBg=="
+  "file": "autovia-0.2.0-prova.zip",
+  "sha256": "a63d6e80fc8023097a9c68c1b3412aae5654a5f673bd4e78dd4875e1e857e111",
+  "firma": "ipayxh7nKH/nFMu1E/acQlQ8k8fOTBebz6guEsebMvdJ0xlSXWsn9lysCoNzk0ENp2I3OvjqzynE+SDndBdgBw=="
 }
