@@ -46,7 +46,17 @@ jobs:
         run: |
           git config user.name "autovia-licenze"
           git config user.email "autovia-licenze@users.noreply.github.com"
-          git add stato-licenze.json
-          git commit -m "stato licenze firmato" || exit 0
-          git pull --rebase origin main
-          git push origin HEAD:main
+          cp stato-licenze.json "$RUNNER_TEMP/stato-licenze.nuovo.json"
+          for TENTATIVO in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/stato-licenze.nuovo.json" stato-licenze.json
+            git add stato-licenze.json
+            git diff --cached --quiet && exit 0
+            git commit -m "stato licenze firmato"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "push rifiutato (tentativo $TENTATIVO di 5), riprovo"
+            sleep 3
+          done
+          echo "pubblicazione fallita dopo 5 tentativi"
+          exit 1
