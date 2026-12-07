@@ -13,6 +13,13 @@
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-07",
+      "evento": "evt_1UkAkcHMkjpMHjGXKuf4zLD5",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {},
@@ -32,6 +39,14 @@
       "evento": "evt_1UkAkcHMkjpMHjGXFsW8fKgL",
       "importo_cent": 20000,
       "tipo": "customer.subscription.created"
+    },
+    {
+      "cliente": "19e5ad379f8e",
+      "codice": null,
+      "data": "2026-12-07",
+      "evento": "evt_1UkAkcHMkjpMHjGXKuf4zLD5",
+      "importo_cent": 0,
+      "tipo": "invoice.paid"
     }
   ],
   "eventi_visti": [],
