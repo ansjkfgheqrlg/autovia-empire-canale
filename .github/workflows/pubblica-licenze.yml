@@ -1,0 +1,52 @@
+# Da copiare nel repo PUBBLICO del canale come .github/workflows/pubblica-licenze.yml
+# (insieme a strumenti/pubblica_licenze.py, licenze/listino.json -> listino.json e chiave-pubblica-licenze.pub).
+# Ripubblica stato-licenze.json FIRMATO: quando cambia l'ingresso (lo scrive il Worker Stripe o Max) e una volta al giorno
+# (rinnova la scadenza del file). La chiave privata sta SOLO nel segreto AUTOVIA_CHIAVE_LICENZE_PEM di questo repo.
+# Sicurezza: nessun trigger da pull request o da fork (i segreti non escono); permessi minimi; un solo giro per volta.
+name: Pubblica licenze
+on:
+  push:
+    branches: [main]
+    paths: ["stato/licenze-pseudonimo.json"]
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      consenti_perpetue:
+        description: "Consenso di Max a cambiare una licenza perpetua (Novacar)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: pubblica-licenze
+  cancel-in-progress: false
+jobs:
+  firma:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography
+      - name: Firma
+        env:
+          AUTOVIA_CHIAVE_LICENZE_PEM: ${{ secrets.AUTOVIA_CHIAVE_LICENZE_PEM }}
+          CONSENSO: ${{ github.event.inputs.consenti_perpetue }}
+        run: |
+          EXTRA=""
+          if [ "$CONSENSO" = "true" ]; then EXTRA="--consenti-perpetue"; fi
+          python strumenti/pubblica_licenze.py firma --stato stato/licenze-pseudonimo.json \
+            --uscita stato-licenze.json --listino listino.json --guardia $EXTRA
+      - name: Controllo con la chiave pubblica
+        run: python strumenti/pubblica_licenze.py verifica --file stato-licenze.json --pubblica chiave-pubblica-licenze.pub
+      - name: Pubblica il file firmato
+        run: |
+          git config user.name "autovia-licenze"
+          git config user.email "autovia-licenze@users.noreply.github.com"
+          git add stato-licenze.json
+          git commit -m "stato licenze firmato" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main

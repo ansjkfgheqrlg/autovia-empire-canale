@@ -1,0 +1,30 @@
+{
+  "versione": 1,
+  "valuta": "EUR",
+  "nota": "Dato di configurazione UNICO del listino di Autovia Empire, deciso da Max il 05/12/2026. Modificabile solo qui: servizio licenze, pagina Prodotti di Areus, bozze email e regole dei moduli lo leggono da questo file.",
+  "moduli": {
+    "preventivi": {"nome": "Preventivi", "cosa": "preventivi PDF da annunci e da lotti di link"},
+    "contratti": {"nome": "Contratti", "cosa": "contratto di vendita dal preventivo o dal PDF del cliente"},
+    "immagini": {"nome": "Immagini", "cosa": "pulizia, miglioramento e cambio sfondo delle foto per i post"}
+  },
+  "mensile": {
+    "1": 200,
+    "contratti+preventivi": 250,
+    "immagini+preventivi": 270,
+    "contratti+immagini": 270,
+    "contratti+immagini+preventivi": 300
+  },
+  "annuale": {"contratti+immagini+preventivi": 3000, "sconto_su_dodici_mesi": 600},
+  "una_tantum": {"contratti+immagini+preventivi": 5000},
+  "speciali": {
+    "novacar": {
+      "nome": "Novacar",
+      "prezzo_una_tantum": 1250,
+      "moduli": ["contratti", "immagini", "preventivi"],
+      "perpetua": true,
+      "mai_bloccato_per_pagamenti": true
+    }
+  },
+  "tolleranza_giorni": 7,
+  "fiscale": "Max usera' la partita IVA di sua madre, d'accordo con lei. Far verificare l'inquadramento (attivita' abituale, IVA sul software, fattura elettronica) al commercialista prima del primo incasso vero."
+}

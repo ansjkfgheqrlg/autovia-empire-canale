@@ -1,0 +1,15 @@
+{
+  "formato": 1,
+  "licenze": {
+    "a5e3b3eb2abcb0f91f2c51dcb85a54b0": {
+      "moduli": [
+        "preventivi"
+      ],
+      "perpetua": true,
+      "sospesa": false,
+      "tolleranza_fino": null,
+      "valido_fino": null
+    }
+  },
+  "sale": "8b3a869068b47df90d57d607d934cba8"
+}
