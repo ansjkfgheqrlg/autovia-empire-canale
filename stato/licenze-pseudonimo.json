@@ -1,4 +1,25 @@
 {
+  "avvisi": [
+    {
+      "data": "2026-12-07",
+      "evento": "evt_1UkAkbHMkjpMHjGXxcEOAKR6",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
+    }
+  ],
+  "clienti": {},
+  "da_abbinare": [
+    {
+      "cliente": "19e5ad379f8e",
+      "codice": null,
+      "data": "2026-12-07",
+      "evento": "evt_1UkAkbHMkjpMHjGXxcEOAKR6",
+      "importo_cent": 0,
+      "tipo": "invoice.finalized"
+    }
+  ],
+  "eventi_visti": [],
   "formato": 1,
   "licenze": {
     "a5e3b3eb2abcb0f91f2c51dcb85a54b0": {
