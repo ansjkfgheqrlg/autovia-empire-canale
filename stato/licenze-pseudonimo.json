@@ -50,7 +50,8 @@
     "evt_1UkNl6HMkjpMHjGX4eQA9bya",
     "evt_1UkNlAHMkjpMHjGXvggnFvT8",
     "evt_1UkNlAHMkjpMHjGXB5ZWqjKv",
-    "evt_1UkNlEHMkjpMHjGXd2rmneeR"
+    "evt_1UkNlEHMkjpMHjGXd2rmneeR",
+    "evt_1UkOo4HMkjpMHjGXKwd2H9nn"
   ],
   "fatture_viste": [
     "b98def39d30268ef"
@@ -94,9 +95,9 @@
       ],
       "moduli_da_prezzo": true,
       "perpetua": false,
-      "sospesa": false,
+      "sospesa": true,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1796722472,
+      "ultimo_evento_ts": 1796737908,
       "valido_fino": "2027-01-18"
     },
     "f3f882f9a02469f04861fa23aaa139c8": {
