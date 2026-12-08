@@ -2,28 +2,7 @@
   "avvisi": [
     {
       "data": "2026-12-07",
-      "evento": "evt_1UkAkbHMkjpMHjGXxcEOAKR6",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-07",
       "evento": "evt_1UkAkcHMkjpMHjGXFsW8fKgL",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXKuf4zLD5",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXcllsuqZN",
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
@@ -34,18 +13,19 @@
       "licenza": null,
       "testo": "licenza non registrata",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-08",
+      "evento": "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
+      "licenza": "f3f882f9a02469f04861fa23aaa139c8",
+      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
+      "tipo": "nuovo_concessionario"
     }
   ],
-  "clienti": {},
+  "clienti": {
+    "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74": "f3f882f9a02469f04861fa23aaa139c8"
+  },
   "da_abbinare": [
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkbHMkjpMHjGXxcEOAKR6",
-      "importo_cent": 0,
-      "tipo": "invoice.finalized"
-    },
     {
       "cliente": "19e5ad379f8e",
       "codice": null,
@@ -56,22 +36,6 @@
     },
     {
       "cliente": "19e5ad379f8e",
-      "codice": null,
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXKuf4zLD5",
-      "importo_cent": 0,
-      "tipo": "invoice.paid"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXcllsuqZN",
-      "importo_cent": 0,
-      "tipo": "invoice.payment_succeeded"
-    },
-    {
-      "cliente": "19e5ad379f8e",
       "codice": "ad9a580c92fdccfd2e8cbcaddd451dec",
       "data": "2026-12-07",
       "evento": "evt_1UkAkcHMkjpMHjGXeTBuEzK2",
@@ -79,7 +43,9 @@
       "tipo": "checkout.session.completed"
     }
   ],
-  "eventi_visti": [],
+  "eventi_visti": [
+    "evt_1UkJgQHMkjpMHjGX0EdUT2NU"
+  ],
   "formato": 1,
   "licenze": {
     "a5e3b3eb2abcb0f91f2c51dcb85a54b0": {
@@ -90,6 +56,16 @@
       "sospesa": false,
       "tolleranza_fino": null,
       "valido_fino": null
+    },
+    "f3f882f9a02469f04861fa23aaa139c8": {
+      "moduli": [
+        "preventivi"
+      ],
+      "perpetua": false,
+      "sospesa": false,
+      "tolleranza_fino": null,
+      "ultimo_evento_ts": 1796718214,
+      "valido_fino": "2027-01-10"
     }
   },
   "sale": "8b3a869068b47df90d57d607d934cba8"
