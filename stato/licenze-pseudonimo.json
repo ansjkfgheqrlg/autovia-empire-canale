@@ -9,60 +9,36 @@
     },
     {
       "data": "2026-12-08",
-      "evento": "evt_1UkJzdHMkjpMHjGXiSibAa00",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
+      "evento": "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
+      "licenza": "6f58b3812bdfca555d3aea586da7b071",
+      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
+      "tipo": "nuovo_concessionario"
     }
   ],
   "clienti": {
-    "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74": "f3f882f9a02469f04861fa23aaa139c8"
+    "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74": "f3f882f9a02469f04861fa23aaa139c8",
+    "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3": "6f58b3812bdfca555d3aea586da7b071"
   },
-  "da_abbinare": [
-    {
-      "cliente": "4f6c60d86adf",
-      "codice": null,
-      "creato_ts": 1796719405,
-      "data": "2026-12-08",
-      "evento": "evt_1UkJzdHMkjpMHjGXiSibAa00",
-      "importo_cent": 20000,
-      "istantanea": {
-        "_h": {
-          "customer": "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3"
-        },
-        "collection_method": "charge_automatically",
-        "id": "sub_1UkJzcHMkjpMHjGXT7aVAE7t",
-        "items": {
-          "data": [
-            {
-              "plan": {
-                "amount": 20000,
-                "metadata": {
-                  "modulo": "preventivi"
-                }
-              },
-              "price": {
-                "metadata": {
-                  "modulo": "preventivi"
-                },
-                "unit_amount": 20000
-              }
-            }
-          ]
-        },
-        "object": "subscription",
-        "status": "trialing",
-        "trial_end": 1797324203
-      },
-      "tipo": "customer.subscription.created"
-    }
-  ],
+  "da_abbinare": [],
   "eventi_visti": [
     "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
-    "evt_1UkJgQHMkjpMHjGXulj4YgTk"
+    "evt_1UkJgQHMkjpMHjGXulj4YgTk",
+    "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
+    "evt_1UkJzdHMkjpMHjGXiSibAa00"
   ],
   "formato": 1,
   "licenze": {
+    "6f58b3812bdfca555d3aea586da7b071": {
+      "moduli": [
+        "preventivi"
+      ],
+      "perpetua": false,
+      "sospesa": false,
+      "tolleranza_fino": null,
+      "ultimo_evento_ts": 1796719406,
+      "valido_fino": "2026-12-16",
+      "valido_provvisorio": true
+    },
     "a5e3b3eb2abcb0f91f2c51dcb85a54b0": {
       "moduli": [
         "preventivi"
