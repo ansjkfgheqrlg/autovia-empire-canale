@@ -1,25 +1,18 @@
 {
   "avvisi": [
     {
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXFsW8fKgL",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXeTBuEzK2",
-      "licenza": null,
-      "testo": "licenza non registrata",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
       "data": "2026-12-08",
       "evento": "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
       "licenza": "f3f882f9a02469f04861fa23aaa139c8",
       "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
       "tipo": "nuovo_concessionario"
+    },
+    {
+      "data": "2026-12-08",
+      "evento": "evt_1UkJzdHMkjpMHjGXiSibAa00",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {
@@ -27,20 +20,41 @@
   },
   "da_abbinare": [
     {
-      "cliente": "19e5ad379f8e",
+      "cliente": "4f6c60d86adf",
       "codice": null,
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXFsW8fKgL",
+      "creato_ts": 1796719405,
+      "data": "2026-12-08",
+      "evento": "evt_1UkJzdHMkjpMHjGXiSibAa00",
       "importo_cent": 20000,
+      "istantanea": {
+        "_h": {
+          "customer": "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3"
+        },
+        "collection_method": "charge_automatically",
+        "id": "sub_1UkJzcHMkjpMHjGXT7aVAE7t",
+        "items": {
+          "data": [
+            {
+              "plan": {
+                "amount": 20000,
+                "metadata": {
+                  "modulo": "preventivi"
+                }
+              },
+              "price": {
+                "metadata": {
+                  "modulo": "preventivi"
+                },
+                "unit_amount": 20000
+              }
+            }
+          ]
+        },
+        "object": "subscription",
+        "status": "trialing",
+        "trial_end": 1797324203
+      },
       "tipo": "customer.subscription.created"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": "ad9a580c92fdccfd2e8cbcaddd451dec",
-      "data": "2026-12-07",
-      "evento": "evt_1UkAkcHMkjpMHjGXeTBuEzK2",
-      "importo_cent": null,
-      "tipo": "checkout.session.completed"
     }
   ],
   "eventi_visti": [
