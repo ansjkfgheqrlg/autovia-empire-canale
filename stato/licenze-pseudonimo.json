@@ -13,18 +13,27 @@
       "licenza": "6f58b3812bdfca555d3aea586da7b071",
       "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
       "tipo": "nuovo_concessionario"
+    },
+    {
+      "data": "2026-12-08",
+      "evento": "evt_1UkKl6HMkjpMHjGX77UaAVhP",
+      "licenza": "b0b8c3d3365c46aad5530e91b789d191",
+      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
+      "tipo": "nuovo_concessionario"
     }
   ],
   "clienti": {
     "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74": "f3f882f9a02469f04861fa23aaa139c8",
-    "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3": "6f58b3812bdfca555d3aea586da7b071"
+    "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3": "6f58b3812bdfca555d3aea586da7b071",
+    "e23f1eea33dc0d301a6bcc82fc5dc5adbae45ae59062047ce96702b6e651b9bd": "b0b8c3d3365c46aad5530e91b789d191"
   },
   "da_abbinare": [],
   "eventi_visti": [
     "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
     "evt_1UkJgQHMkjpMHjGXulj4YgTk",
     "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
-    "evt_1UkJzdHMkjpMHjGXiSibAa00"
+    "evt_1UkJzdHMkjpMHjGXiSibAa00",
+    "evt_1UkKl6HMkjpMHjGX77UaAVhP"
   ],
   "formato": 1,
   "licenze": {
@@ -47,6 +56,17 @@
       "sospesa": false,
       "tolleranza_fino": null,
       "valido_fino": null
+    },
+    "b0b8c3d3365c46aad5530e91b789d191": {
+      "moduli": [
+        "preventivi"
+      ],
+      "moduli_da_prezzo": true,
+      "perpetua": false,
+      "sospesa": false,
+      "tolleranza_fino": null,
+      "ultimo_evento_ts": 1796722347,
+      "valido_fino": "2026-12-15"
     },
     "f3f882f9a02469f04861fa23aaa139c8": {
       "moduli": [
