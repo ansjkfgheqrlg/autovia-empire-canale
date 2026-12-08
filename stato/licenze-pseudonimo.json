@@ -35,7 +35,11 @@
     "evt_1UkJzdHMkjpMHjGXiSibAa00",
     "evt_1UkKl6HMkjpMHjGX77UaAVhP",
     "evt_1UkKn1HMkjpMHjGXqC9LGkgS",
-    "evt_1UkKn6HMkjpMHjGXqYQHjMpU"
+    "evt_1UkKn6HMkjpMHjGXqYQHjMpU",
+    "evt_1UkKn6HMkjpMHjGXjYFpBoSu"
+  ],
+  "fatture_viste": [
+    "b98def39d30268ef"
   ],
   "formato": 1,
   "licenze": {
@@ -68,7 +72,7 @@
       "sospesa": false,
       "tolleranza_fino": null,
       "ultimo_evento_ts": 1796722472,
-      "valido_fino": "2026-12-15"
+      "valido_fino": "2027-01-18"
     },
     "f3f882f9a02469f04861fa23aaa139c8": {
       "moduli": [
