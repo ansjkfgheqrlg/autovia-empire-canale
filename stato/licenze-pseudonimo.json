@@ -34,7 +34,8 @@
     "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
     "evt_1UkJzdHMkjpMHjGXiSibAa00",
     "evt_1UkKl6HMkjpMHjGX77UaAVhP",
-    "evt_1UkKn1HMkjpMHjGXqC9LGkgS"
+    "evt_1UkKn1HMkjpMHjGXqC9LGkgS",
+    "evt_1UkKn6HMkjpMHjGXqYQHjMpU"
   ],
   "formato": 1,
   "licenze": {
@@ -66,7 +67,7 @@
       "perpetua": false,
       "sospesa": false,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1796722467,
+      "ultimo_evento_ts": 1796722472,
       "valido_fino": "2026-12-15"
     },
     "f3f882f9a02469f04861fa23aaa139c8": {
