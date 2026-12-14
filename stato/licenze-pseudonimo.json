@@ -83,6 +83,13 @@
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-14",
+      "evento": "evt_1Umi5rHMkjpMHjGX7dL9iI3a",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {
@@ -251,6 +258,43 @@
         "status": "complete"
       },
       "tipo": "checkout.session.completed"
+    },
+    {
+      "cliente": "19e5ad379f8e",
+      "codice": null,
+      "creato_ts": 1797288703,
+      "data": "2026-12-14",
+      "evento": "evt_1Umi5rHMkjpMHjGX7dL9iI3a",
+      "importo_cent": 20000,
+      "istantanea": {
+        "_h": {
+          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
+        },
+        "collection_method": "charge_automatically",
+        "id": "sub_1UkAkbHMkjpMHjGXHplD24Ye",
+        "items": {
+          "data": [
+            {
+              "plan": {
+                "amount": 20000,
+                "metadata": {
+                  "modulo": "preventivi"
+                }
+              },
+              "price": {
+                "metadata": {
+                  "modulo": "preventivi"
+                },
+                "unit_amount": 20000
+              }
+            }
+          ]
+        },
+        "object": "subscription",
+        "status": "active",
+        "trial_end": 1797288676
+      },
+      "tipo": "customer.subscription.updated"
     }
   ],
   "eventi_visti": [
