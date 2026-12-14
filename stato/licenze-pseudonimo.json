@@ -90,6 +90,13 @@
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-14",
+      "evento": "evt_1Umj2eHMkjpMHjGXUT77ZPHe",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {
@@ -295,6 +302,44 @@
         "trial_end": 1797288676
       },
       "tipo": "customer.subscription.updated"
+    },
+    {
+      "cliente": "19e5ad379f8e",
+      "codice": null,
+      "creato_ts": 1797292348,
+      "data": "2026-12-14",
+      "evento": "evt_1Umj2eHMkjpMHjGXUT77ZPHe",
+      "importo_cent": 20000,
+      "istantanea": {
+        "_h": {
+          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
+        },
+        "collection_method": "charge_automatically",
+        "due_date": null,
+        "id": "in_1Umi5qHMkjpMHjGXXpeO6jPf",
+        "lines": {
+          "data": [
+            {
+              "amount": 20000,
+              "period": {
+                "end": 1799967076,
+                "start": 1797288676
+              },
+              "pricing": {
+                "price_details": {},
+                "unit_amount_decimal": "20000"
+              }
+            }
+          ]
+        },
+        "object": "invoice",
+        "parent": {
+          "subscription_details": {}
+        },
+        "status": "paid",
+        "total": 20000
+      },
+      "tipo": "invoice.payment_succeeded"
     }
   ],
   "eventi_visti": [
