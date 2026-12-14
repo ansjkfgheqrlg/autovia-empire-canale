@@ -55,6 +55,13 @@
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-14",
+      "evento": "evt_1UmUKvHMkjpMHjGXGjdbYNMK",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {
@@ -137,6 +144,26 @@
         },
         "amount_total": 59999,
         "id": "cs_test_a0NhkugUpHJjKw6C3vgpCJehoDyyD0JcA25BGHD6zTaKMyAyAHz9p7rHk6",
+        "mode": "payment",
+        "object": "checkout.session",
+        "payment_status": "paid",
+        "status": "complete"
+      },
+      "tipo": "checkout.session.completed"
+    },
+    {
+      "cliente": null,
+      "codice": null,
+      "creato_ts": 1797235821,
+      "data": "2026-12-14",
+      "evento": "evt_1UmUKvHMkjpMHjGXGjdbYNMK",
+      "importo_cent": null,
+      "istantanea": {
+        "_h": {
+          "payment_intent": "1530e0c362cb1c5bc164adbfd11a7a383d273ed51f92e5d51621aa2ff790d47e"
+        },
+        "amount_total": 59999,
+        "id": "cs_test_a0XDzRtGUJ8awiQjL5KNSUFimemOT1NjAeHHLE1ApTs3cLzt3iS6basB87",
         "mode": "payment",
         "object": "checkout.session",
         "payment_status": "paid",
