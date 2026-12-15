@@ -55,9 +55,18 @@
       "licenza": null,
       "testo": "pagamento senza codice concessionario",
       "tipo": "pagamento_da_abbinare"
+    },
+    {
+      "data": "2026-12-15",
+      "evento": "evt_1Un4DLHtF6MWlYvWA0i84LNv",
+      "licenza": "0c7beb0935e7f32f1dcc502f476dddcc",
+      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
+      "tipo": "nuovo_concessionario"
     }
   ],
-  "clienti": {},
+  "clienti": {
+    "0c5c48f0d351c744d058ea960b940b4ef73518903219a3354c22445df615eac0": "0c7beb0935e7f32f1dcc502f476dddcc"
+  },
   "da_abbinare": [
     {
       "cliente": "14aa32afbb2a",
@@ -365,11 +374,25 @@
   "eventi_visti": [
     "evt_1UmzWgHtF6MWlYvWtHhmBboW",
     "evt_1Umzi2HtF6MWlYvWLi2m6MNy",
-    "evt_1Un2rPHtF6MWlYvWPAfsswj6"
+    "evt_1Un2rPHtF6MWlYvWPAfsswj6",
+    "evt_1Un4DLHtF6MWlYvWA0i84LNv"
   ],
   "fatture_viste": [],
   "formato": 1,
   "licenze": {
+    "0c7beb0935e7f32f1dcc502f476dddcc": {
+      "moduli": [
+        "contratti",
+        "immagini",
+        "preventivi"
+      ],
+      "perpetua": false,
+      "sospesa": false,
+      "tolleranza_fino": null,
+      "ultimo_evento_ts": 1797373735,
+      "valido_fino": "2026-12-23",
+      "valido_provvisorio": true
+    },
     "548175e4031b69aa2c6002e9fd8de14a": {
       "moduli": [
         "preventivi"
