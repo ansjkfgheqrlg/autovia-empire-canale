@@ -1,7 +1,53 @@
 {
-  "avvisi": [],
+  "avvisi": [
+    {
+      "data": "2026-12-15",
+      "evento": "evt_1Umr1yHMkjpMHjGXI9s9I9Sf",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
+    }
+  ],
   "clienti": {},
-  "da_abbinare": [],
+  "da_abbinare": [
+    {
+      "cliente": "14aa32afbb2a",
+      "codice": null,
+      "creato_ts": 1797323058,
+      "data": "2026-12-15",
+      "evento": "evt_1Umr1yHMkjpMHjGXI9s9I9Sf",
+      "importo_cent": 20000,
+      "istantanea": {
+        "_h": {
+          "customer": "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74"
+        },
+        "collection_method": "charge_automatically",
+        "id": "sub_1UkJgPHMkjpMHjGXgYhQO7IC",
+        "items": {
+          "data": [
+            {
+              "plan": {
+                "amount": 20000,
+                "metadata": {
+                  "modulo": "preventivi"
+                }
+              },
+              "price": {
+                "metadata": {
+                  "modulo": "preventivi"
+                },
+                "unit_amount": 20000
+              }
+            }
+          ]
+        },
+        "object": "subscription",
+        "status": "active",
+        "trial_end": 1797323012
+      },
+      "tipo": "customer.subscription.updated"
+    }
+  ],
   "eventi_visti": [],
   "fatture_viste": [],
   "formato": 1,
