@@ -1,481 +1,30 @@
 {
-  "avvisi": [
-    {
-      "data": "2026-12-08",
-      "evento": "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
-      "licenza": "f3f882f9a02469f04861fa23aaa139c8",
-      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
-      "tipo": "nuovo_concessionario"
-    },
-    {
-      "data": "2026-12-08",
-      "evento": "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
-      "licenza": "6f58b3812bdfca555d3aea586da7b071",
-      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
-      "tipo": "nuovo_concessionario"
-    },
-    {
-      "data": "2026-12-08",
-      "evento": "evt_1UkKl6HMkjpMHjGX77UaAVhP",
-      "licenza": "b0b8c3d3365c46aad5530e91b789d191",
-      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
-      "tipo": "nuovo_concessionario"
-    },
-    {
-      "data": "2026-12-08",
-      "evento": "evt_1UkNjRHMkjpMHjGXOtw10Bcq",
-      "licenza": "548175e4031b69aa2c6002e9fd8de14a",
-      "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
-      "tipo": "nuovo_concessionario"
-    },
-    {
-      "data": "2026-12-09",
-      "evento": "evt_1UklDqHMkjpMHjGXOpvVJ9Pu",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-09",
-      "evento": "evt_1UklJwHMkjpMHjGX8tFPmvEM",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-10",
-      "evento": "evt_1Ul46jHMkjpMHjGXTJiTKQgj",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1UmTm6HMkjpMHjGXZe5KiYkL",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1UmUKvHMkjpMHjGXGjdbYNMK",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1UmUilHMkjpMHjGXp61D43yj",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1UmZ36HMkjpMHjGXI24E7Q2S",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1UmZ41HMkjpMHjGXcOImdVIC",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1Umi5rHMkjpMHjGX7dL9iI3a",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXUT77ZPHe",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXntfIw0QP",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    },
-    {
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXeBBSYj7J",
-      "licenza": null,
-      "testo": "pagamento senza codice concessionario",
-      "tipo": "pagamento_da_abbinare"
-    }
-  ],
-  "clienti": {
-    "14aa32afbb2ab1afa10e9c1c6b28a3fa3256d01d0c59aeeca1532b037e048e74": "f3f882f9a02469f04861fa23aaa139c8",
-    "4f6c60d86adfe6e08d89da73411ed2e5a618216aacccf467e13749431d5562d3": "6f58b3812bdfca555d3aea586da7b071",
-    "5f49cbddce5bae683599642e1270828e5b670e9e093da56cc197e606c39bcf95": "548175e4031b69aa2c6002e9fd8de14a",
-    "e23f1eea33dc0d301a6bcc82fc5dc5adbae45ae59062047ce96702b6e651b9bd": "b0b8c3d3365c46aad5530e91b789d191"
-  },
-  "da_abbinare": [
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1796824074,
-      "data": "2026-12-09",
-      "evento": "evt_1UklDqHMkjpMHjGXOpvVJ9Pu",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "29b9b24915a864d10aea6795e5ac9de1982e277ef62823e8cb9e076fc5d49557"
-        },
-        "amount_total": 9700,
-        "id": "cs_test_a0xA8yWx1npxB1JlUV8OxratwRJajxE1BmGrsPEREnoANLu2nbyA5xwEyb",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1796824452,
-      "data": "2026-12-09",
-      "evento": "evt_1UklJwHMkjpMHjGX8tFPmvEM",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "689599a5efe0ee3190d6345cfb1ecdcaa2a6c9221132455e0a977536b7db7088"
-        },
-        "amount_total": 9700,
-        "id": "cs_test_a0qM0RsjgBG5Nvq2u35QJLdjB16WmboJ8Rzl9jVyQM7mIknIBVcJm3JORq",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1796896669,
-      "data": "2026-12-10",
-      "evento": "evt_1Ul46jHMkjpMHjGXTJiTKQgj",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "0d41d8ee01beee5b0c0b88486188bfd447a4b77e99168026e15f538afb800d3f"
-        },
-        "amount_total": 9700,
-        "id": "cs_test_a02tcS8mb0CpvCMBceR7eA63IVCh9PYr4qFssEHQlGnquGrd3DlkRG0IbS",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1797233662,
-      "data": "2026-12-14",
-      "evento": "evt_1UmTm6HMkjpMHjGXZe5KiYkL",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "6455c560f644294c5f5a7a4d3c2ec0b56f860eb62b1f953a589d6aad7a60ac75"
-        },
-        "amount_total": 59999,
-        "id": "cs_test_a0NhkugUpHJjKw6C3vgpCJehoDyyD0JcA25BGHD6zTaKMyAyAHz9p7rHk6",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1797235821,
-      "data": "2026-12-14",
-      "evento": "evt_1UmUKvHMkjpMHjGXGjdbYNMK",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "1530e0c362cb1c5bc164adbfd11a7a383d273ed51f92e5d51621aa2ff790d47e"
-        },
-        "amount_total": 59999,
-        "id": "cs_test_a0XDzRtGUJ8awiQjL5KNSUFimemOT1NjAeHHLE1ApTs3cLzt3iS6basB87",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1797237299,
-      "data": "2026-12-14",
-      "evento": "evt_1UmUilHMkjpMHjGXp61D43yj",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "7caac52a79935cdee44341602f29699ba511a5be53755a3524a3782ff13000e0"
-        },
-        "amount_total": 59999,
-        "id": "cs_test_a0abiGd6dhkJll92osX5XM7VkfH5oN3QDAgRkyuQlhchls4vCpvrkg5cbd",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1797253936,
-      "data": "2026-12-14",
-      "evento": "evt_1UmZ36HMkjpMHjGXI24E7Q2S",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "c8f11b1d1a35ef8675ee515da94615d4a8d748c58c00d33c64a27ca437a3ebc1"
-        },
-        "amount_total": 59999,
-        "id": "cs_test_a0SrBZawmzvEjmH2w6Exft36SPKAnfULAI53x4R9ok29mlsvHNIOGR0rIW",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": null,
-      "codice": null,
-      "creato_ts": 1797253992,
-      "data": "2026-12-14",
-      "evento": "evt_1UmZ41HMkjpMHjGXcOImdVIC",
-      "importo_cent": null,
-      "istantanea": {
-        "_h": {
-          "payment_intent": "11bded9dc2ebe8ff930403807642ef62004d4a06eb7d81f804c444bf7f3400dc"
-        },
-        "amount_total": 59999,
-        "id": "cs_test_a0Z3535brgYw5IcrmdkuydFdqGCfAcbpBOnNp47F0TWKSTRSky5pQLwRMW",
-        "mode": "payment",
-        "object": "checkout.session",
-        "payment_status": "paid",
-        "status": "complete"
-      },
-      "tipo": "checkout.session.completed"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "creato_ts": 1797288703,
-      "data": "2026-12-14",
-      "evento": "evt_1Umi5rHMkjpMHjGX7dL9iI3a",
-      "importo_cent": 20000,
-      "istantanea": {
-        "_h": {
-          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
-        },
-        "collection_method": "charge_automatically",
-        "id": "sub_1UkAkbHMkjpMHjGXHplD24Ye",
-        "items": {
-          "data": [
-            {
-              "plan": {
-                "amount": 20000,
-                "metadata": {
-                  "modulo": "preventivi"
-                }
-              },
-              "price": {
-                "metadata": {
-                  "modulo": "preventivi"
-                },
-                "unit_amount": 20000
-              }
-            }
-          ]
-        },
-        "object": "subscription",
-        "status": "active",
-        "trial_end": 1797288676
-      },
-      "tipo": "customer.subscription.updated"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "creato_ts": 1797292348,
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXUT77ZPHe",
-      "importo_cent": 20000,
-      "istantanea": {
-        "_h": {
-          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
-        },
-        "collection_method": "charge_automatically",
-        "due_date": null,
-        "id": "in_1Umi5qHMkjpMHjGXXpeO6jPf",
-        "lines": {
-          "data": [
-            {
-              "amount": 20000,
-              "period": {
-                "end": 1799967076,
-                "start": 1797288676
-              },
-              "pricing": {
-                "price_details": {},
-                "unit_amount_decimal": "20000"
-              }
-            }
-          ]
-        },
-        "object": "invoice",
-        "parent": {
-          "subscription_details": {}
-        },
-        "status": "paid",
-        "total": 20000
-      },
-      "tipo": "invoice.payment_succeeded"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "creato_ts": 1797292348,
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXntfIw0QP",
-      "importo_cent": 20000,
-      "istantanea": {
-        "_h": {
-          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
-        },
-        "collection_method": "charge_automatically",
-        "due_date": null,
-        "id": "in_1Umi5qHMkjpMHjGXXpeO6jPf",
-        "lines": {
-          "data": [
-            {
-              "amount": 20000,
-              "period": {
-                "end": 1799967076,
-                "start": 1797288676
-              },
-              "pricing": {
-                "price_details": {},
-                "unit_amount_decimal": "20000"
-              }
-            }
-          ]
-        },
-        "object": "invoice",
-        "parent": {
-          "subscription_details": {}
-        },
-        "status": "paid",
-        "total": 20000
-      },
-      "tipo": "invoice.paid"
-    },
-    {
-      "cliente": "19e5ad379f8e",
-      "codice": null,
-      "creato_ts": 1797292348,
-      "data": "2026-12-14",
-      "evento": "evt_1Umj2eHMkjpMHjGXeBBSYj7J",
-      "importo_cent": 20000,
-      "istantanea": {
-        "_h": {
-          "customer": "19e5ad379f8e9ad417963e926be60f05d567c1b549cc65e1ab901a5430ab20a3"
-        },
-        "collection_method": "charge_automatically",
-        "due_date": null,
-        "id": "in_1Umi5qHMkjpMHjGXXpeO6jPf",
-        "lines": {
-          "data": [
-            {
-              "amount": 20000,
-              "period": {
-                "end": 1799967076,
-                "start": 1797288676
-              },
-              "pricing": {
-                "price_details": {},
-                "unit_amount_decimal": "20000"
-              }
-            }
-          ]
-        },
-        "object": "invoice",
-        "parent": {
-          "subscription_details": {}
-        },
-        "status": "open",
-        "total": 20000
-      },
-      "tipo": "invoice.finalized"
-    }
-  ],
-  "eventi_visti": [
-    "evt_1UkJgQHMkjpMHjGX0EdUT2NU",
-    "evt_1UkJgQHMkjpMHjGXulj4YgTk",
-    "evt_1UkJzeHMkjpMHjGX8lwA9DIF",
-    "evt_1UkJzdHMkjpMHjGXiSibAa00",
-    "evt_1UkKl6HMkjpMHjGX77UaAVhP",
-    "evt_1UkKn1HMkjpMHjGXqC9LGkgS",
-    "evt_1UkKn6HMkjpMHjGXqYQHjMpU",
-    "evt_1UkKn6HMkjpMHjGXjYFpBoSu",
-    "evt_1UkKn6HMkjpMHjGX6I4iLamV",
-    "evt_1UkNjRHMkjpMHjGXOtw10Bcq",
-    "evt_1UkNl6HMkjpMHjGX4eQA9bya",
-    "evt_1UkNlAHMkjpMHjGXvggnFvT8",
-    "evt_1UkNlAHMkjpMHjGXB5ZWqjKv",
-    "evt_1UkNlEHMkjpMHjGXd2rmneeR",
-    "evt_1UkOo4HMkjpMHjGXKwd2H9nn",
-    "evt_collaudo_firma"
-  ],
-  "fatture_viste": [
-    "b98def39d30268ef"
-  ],
+  "avvisi": [],
+  "clienti": {},
+  "da_abbinare": [],
+  "eventi_visti": [],
+  "fatture_viste": [],
   "formato": 1,
   "licenze": {
     "548175e4031b69aa2c6002e9fd8de14a": {
       "moduli": [
         "preventivi"
       ],
-      "moduli_da_prezzo": true,
       "perpetua": false,
-      "sospesa": false,
-      "tolleranza_fino": "2026-12-15",
-      "ultimo_evento_ts": 1796733885,
-      "valido_fino": "2026-12-23"
+      "prova": true,
+      "sospesa": true,
+      "tolleranza_fino": null,
+      "valido_fino": "2026-12-14"
     },
     "6f58b3812bdfca555d3aea586da7b071": {
       "moduli": [
         "preventivi"
       ],
       "perpetua": false,
-      "sospesa": false,
+      "prova": true,
+      "sospesa": true,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1796719406,
-      "valido_fino": "2026-12-16",
-      "valido_provvisorio": true
+      "valido_fino": "2026-12-14"
     },
     "a5e3b3eb2abcb0f91f2c51dcb85a54b0": {
       "moduli": [
@@ -490,22 +39,21 @@
       "moduli": [
         "preventivi"
       ],
-      "moduli_da_prezzo": true,
       "perpetua": false,
+      "prova": true,
       "sospesa": true,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1796737908,
-      "valido_fino": "2027-01-18"
+      "valido_fino": "2026-12-14"
     },
     "f3f882f9a02469f04861fa23aaa139c8": {
       "moduli": [
         "preventivi"
       ],
       "perpetua": false,
-      "sospesa": false,
+      "prova": true,
+      "sospesa": true,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1796718214,
-      "valido_fino": "2027-01-10"
+      "valido_fino": "2026-12-14"
     }
   },
   "sale": "8b3a869068b47df90d57d607d934cba8"
