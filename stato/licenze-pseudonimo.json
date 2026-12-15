@@ -362,7 +362,9 @@
       "tipo": "invoice.paid"
     }
   ],
-  "eventi_visti": [],
+  "eventi_visti": [
+    "evt_1UmzWgHtF6MWlYvWtHhmBboW"
+  ],
   "fatture_viste": [],
   "formato": 1,
   "licenze": {
