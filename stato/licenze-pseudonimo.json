@@ -379,7 +379,8 @@
     "evt_1Un4DMHtF6MWlYvWQMUgPywT",
     "evt_1Un4DMHtF6MWlYvWaAVzYxjM",
     "evt_1Un4GOHtF6MWlYvWGp2jLQLO",
-    "evt_1UnPiXHtF6MWlYvWuAW5P4PX"
+    "evt_1UnPiXHtF6MWlYvWuAW5P4PX",
+    "evt_1UnQXjHtF6MWlYvWPvZzbdel"
   ],
   "fatture_viste": [],
   "formato": 1,
@@ -394,7 +395,7 @@
       "perpetua": false,
       "sospesa": true,
       "tolleranza_fino": null,
-      "ultimo_evento_ts": 1797456393,
+      "ultimo_evento_ts": 1797459567,
       "valido_fino": "2027-01-21"
     },
     "548175e4031b69aa2c6002e9fd8de14a": {
