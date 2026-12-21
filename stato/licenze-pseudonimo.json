@@ -62,6 +62,13 @@
       "licenza": "0c7beb0935e7f32f1dcc502f476dddcc",
       "testo": "nuovo concessionario registrato in automatico dal primo pagamento: da controllare (piano e moduli letti dal prezzo)",
       "tipo": "nuovo_concessionario"
+    },
+    {
+      "data": "2026-12-21",
+      "evento": "evt_1Up4DoHMkjpMHjGXXFfQYHnD",
+      "licenza": null,
+      "testo": "pagamento senza codice concessionario",
+      "tipo": "pagamento_da_abbinare"
     }
   ],
   "clienti": {
@@ -369,6 +376,26 @@
         "total": 20000
       },
       "tipo": "invoice.paid"
+    },
+    {
+      "cliente": null,
+      "codice": null,
+      "creato_ts": 1797850420,
+      "data": "2026-12-21",
+      "evento": "evt_1Up4DoHMkjpMHjGXXFfQYHnD",
+      "importo_cent": null,
+      "istantanea": {
+        "_h": {
+          "payment_intent": "3ac6e9e40e7beb40d1992b3afe8ce2413700af2305e64fa1f85728f38db4a84d"
+        },
+        "amount_total": 59999,
+        "id": "cs_test_a03pl8Gm5OFRsZXXrZBI3COwoWhFaXWbYHWM7tSYV2QlKbH8Bde6j4mhlv",
+        "mode": "payment",
+        "object": "checkout.session",
+        "payment_status": "paid",
+        "status": "complete"
+      },
+      "tipo": "checkout.session.completed"
     }
   ],
   "eventi_visti": [
