@@ -1,6 +1,6 @@
 {
-  "emesso": "2026-12-22T12:40:13+00:00",
-  "firma": "j8TAcaMDegzGfhu2YbtpBC/W/YmFz2XShPnuXSyBl28Q5yY9CuV/ecIqDbjuNep4pEorOE3Ww1GrZHSH3DL3DQ==",
+  "emesso": "2026-12-23T12:16:47+00:00",
+  "firma": "om3ArYAOpipPbXQix8PnULnhFQAG3LYmja1ngYMC0B8jaAMAJkbb0mdkLJXDAuDYoQiJv7ttUY2SroCRBMYACQ==",
   "formato": 1,
   "licenze": {
     "0c7beb0935e7f32f1dcc502f476dddcc": {
@@ -70,6 +70,6 @@
     }
   },
   "sale": "8b3a869068b47df90d57d607d934cba8",
-  "seq": 1797943213,
-  "valido_fino": "2027-01-01T12:40:13+00:00"
+  "seq": 1798028207,
+  "valido_fino": "2027-01-02T12:16:47+00:00"
 }
