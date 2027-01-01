@@ -1,7 +1,7 @@
 {
-  "versione": "0.2.1",
+  "versione": "0.2.2",
   "canale": "stabile",
-  "file": "autovia-0.2.1.zip",
-  "sha256": "d86db66b4b817ba4438e0f54226aa58865a4e23173de16b07ad8acc215dda7ba",
-  "firma": "kq8N8TVzLCIG7G5PygsUbpn/caPBoL1rXTZ/+f37AZ+mEQJOxNg1gORPafZU5GKih7la45wxwtmISvT/qmdeCA=="
+  "file": "autovia-0.2.2.zip",
+  "sha256": "58d7c9cabce6ea956f137aeb21cce540416e9219be51a14f0e809166e6c0034d",
+  "firma": "o3pSb6YkX+08gNNuaJb+AijACTIhDKLDe9VOh6UfHd6EdBTkE3b+52VkNVOxWxAwgMOl0rz2fUt7lG4EbxdpBQ=="
 }
